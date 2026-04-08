@@ -1,0 +1,42 @@
+<html>
+<head>
+    <title>Form Pendaftaran</title>
+    <link rel="stylesheet" style="text/css" href="cocosum2.css">
+</head>
+<body>
+
+
+<div class="outer-box">
+    <div class="inner-box">
+        <h2> Form Pendaftaran </h2>
+		
+		<form id="formData">
+            <p><b>nama:</b></p>
+            <input type="text" name="nama" required>
+
+            <p><b>kelas:</b></p>
+            <input type="text" name="kelas" required>
+
+            <p><b>umur:</b></p>
+            <label><input type="radio" name="umur" value="10-12"> 10-12 thn</label><br>
+            <label><input type="radio" name="umur" value="12-13"> 12-13 thn</label><br>
+            <label><input type="radio" name="umur" value="13-14"> 13-14 thn</label>
+
+            <p><b>jenis kelamin:</b></p>
+            <label><input type="radio" name="jk" value="laki-laki"> laki-laki</label><br>
+            <label><input type="radio" name="jk" value="perempuan"> perempuan</label>
+
+            <p><b>tingkatan:</b></p>
+            <label><input type="radio" name="tingkat" value="sd"> sd</label><br>
+            <label><input type="radio" name="tingkat" value="smp"> smp</label><br>
+            <label><input type="radio" name="tingkat" value="sma"> sma</label>
+
+            <br><br>
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+</div>
+
+<script src="cocosum2.js"></script>
+</body>
+</html>
